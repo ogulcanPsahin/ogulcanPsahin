@@ -47,7 +47,7 @@
 
 ### 📫 Contact
 You can reach me here:  
-📩 **ogulcansahin@** (mail adresini eklersen koyayım)  
+📩 ogulcans.ahin@gmail.com
 🌐 Portfolio: *coming soon…*
 
 ---
